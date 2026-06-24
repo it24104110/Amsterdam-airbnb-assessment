@@ -1,0 +1,8 @@
+test_id,question,expected_focus
+Q1,What are the main price drivers in Amsterdam Airbnb listings?,Retrieve relevant project evidence and answer with sources and limitations.
+Q2,Which neighbourhood or room type should a host use for price benchmarking?,Retrieve relevant project evidence and answer with sources and limitations.
+Q3,Can we forecast demand from the calendar data?,Retrieve relevant project evidence and answer with sources and limitations.
+Q4,How reliable is the price prediction model?,Retrieve relevant project evidence and answer with sources and limitations.
+Q5,What should hosts improve based on reviews and ratings?,Retrieve relevant project evidence and answer with sources and limitations.
+Q6,What are the biggest limitations in this analysis?,Retrieve relevant project evidence and answer with sources and limitations.
+Q7,Give three business recommendations for a new Amsterdam host.,Retrieve relevant project evidence and answer with sources and limitations.

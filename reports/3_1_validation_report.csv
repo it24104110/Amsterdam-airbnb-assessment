@@ -1,0 +1,8 @@
+check,failed_count,total_count,failed_pct,status,description
+Latitude must be between -90 and 90,0,10480,0.0,pass,Invalid latitude would break geographic analysis.
+Longitude must be between -180 and 180,0,10480,0.0,pass,Invalid longitude would break geographic analysis.
+Listing availability_365 must be between 0 and 365,0,10480,0.0,pass,Availability should represent days in a one-year window.
+Number of reviews cannot be negative,0,10480,0.0,pass,"Review counts are counts, so negative values are invalid."
+Review score rating should be between 0 and 5 when present,0,9383,0.0,pass,Inside Airbnb review ratings are expected to be on a 0 to 5 scale.
+Calendar minimum_nights should be less than or equal to maximum_nights,0,3825200,0.0,pass,Minimum stay should not be greater than maximum stay.
+Calendar available should only contain t or f,0,3825200,0.0,pass,The raw calendar available field should use t/f values.

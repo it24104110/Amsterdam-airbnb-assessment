@@ -1,0 +1,2 @@
+analysis_requested,status,calendar_price_non_null,adjusted_price_non_null,safe_alternative
+Daily or monthly calendar price trend,Not supported by Amsterdam calendar extract,0,0,Use listing-level price for static comparisons and calendar availability/minimum nights for time patterns.

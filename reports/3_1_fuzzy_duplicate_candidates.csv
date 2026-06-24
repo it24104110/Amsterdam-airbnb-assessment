@@ -1,0 +1,342 @@
+host_id,listing_id_1,listing_id_2,name_1,name_2,neighbourhood,similarity_score
+1557835,21009564,42834134,THE LITTLE LOFT (private apartment in the center),THE LITTLE LOFT 2 private apartment in city center,Centrum-Oost,0.909
+3040748,613088,3155284,Your own cottage in the countryside,Your cottage in the countryside,Noord-Oost,0.939
+3040748,7160841,17365362,Your  waggon at the cows paradise,Your nice waggon at the cows paradise,Noord-Oost,0.943
+3205205,989222,766698737588514894,Travel and sleep like a local 75m2,Travel and sleep like a local,De Pijp - Rivierenbuurt,0.921
+3786292,17804395,21790701,Van OldenBnB 2 - just one block from the Jordaan!,Van OldenBnB - just one block from the Jordaan!,Westerpark,0.979
+4013546,761411,3346620,Amsterdam sweethome - Clean Quiet Safe,Amsterdam sweethome - Clean Quiet Safe 2,Noord-Oost,0.974
+4574185,868418,922489,Tranquil wooden house with free parking,Tranquil wooden house with free parking,Noord-West,1.0
+4614541,874076,877702,The Weavery Boutique Bed&Breakfast2,The Weavery Boutique Bed&Breakfast1,Centrum-Oost,0.971
+4905127,1350096,1350246,"Casa Vrolik, Amsterdam, Oosterparkbuurt BnB 2pp.","Casa Vrolik, Amsterdam, Oosterparkbuurt Bnb 1pp",Oud-Oost,0.968
+5646154,1025482,1314658426702302685,"Houseboat,Centre,Garden, Breakfast, Cheap parking","Houseboat, Centre, Garden,Breakfast, Cheap parking",Oud-Noord,0.97
+6507475,20433472,20791949,Charming and quiet room in City Center!,Charming and quiet rooms in City Center!,Centrum-West,0.987
+6870134,17874135,21211980,Clean comfy private studio in De Pijp central,Clean comfy private studio in De Pijp central,De Pijp - Rivierenbuurt,1.0
+8321212,23899829,24402987,PH93 Amsterdam - Room P,PH93 Amsterdam - Room H,Centrum-West,0.957
+8449480,1028053877141160558,1028111447312604017,Vondel 99 suites (V),Vondel 99 suites (A),De Baarsjes - Oud-West,0.95
+8849348,20405959,1305475108011068851,"Cozy Room in Charming Dutch Home, City Centre","Stylish Room in Charming Dutch Home, City Centre",Centrum-West,0.903
+10076897,9641233,10025641,Hotel Jansen Amsterdam Vondel 0.01,Hotel Jansen Amsterdam Vondel 0.05,Zuid,0.971
+10076897,9641233,10043980,Hotel Jansen Amsterdam Vondel 0.01,Hotel Jansen Amsterdam Vondel 0.13,Zuid,0.971
+10076897,9641233,10044256,Hotel Jansen Amsterdam Vondel 0.01,Hotel Jansen Amsterdam Vondel 0.04,Zuid,0.971
+10076897,9641233,10145992,Hotel Jansen Amsterdam Vondel 0.01,Hotel Jansen Amsterdam Vondel 0.07,Zuid,0.971
+10076897,10025641,10043980,Hotel Jansen Amsterdam Vondel 0.05,Hotel Jansen Amsterdam Vondel 0.13,Zuid,0.941
+10076897,10025641,10044256,Hotel Jansen Amsterdam Vondel 0.05,Hotel Jansen Amsterdam Vondel 0.04,Zuid,0.971
+10076897,10025641,10145992,Hotel Jansen Amsterdam Vondel 0.05,Hotel Jansen Amsterdam Vondel 0.07,Zuid,0.971
+10076897,10043980,10044256,Hotel Jansen Amsterdam Vondel 0.13,Hotel Jansen Amsterdam Vondel 0.04,Zuid,0.941
+10076897,10043980,10145992,Hotel Jansen Amsterdam Vondel 0.13,Hotel Jansen Amsterdam Vondel 0.07,Zuid,0.941
+10076897,10044256,10145992,Hotel Jansen Amsterdam Vondel 0.04,Hotel Jansen Amsterdam Vondel 0.07,Zuid,0.971
+12327340,4283460,18407771,Room3-Jordaan Marina/Pool Table/Spa bath/Roof area,Room 4-Jordaan canal/Pool Table/Spa bath/Roof area,Centrum-West,0.92
+14122005,2761156,2763386,Comfortable sky room 2 12th floor,Comfortable Sky Room 1 on  12th floor,Slotervaart,0.914
+14574533,2861667,2981842,Hotel Not Hotel Amsterdam: Secret Bookcase Medium,Hotel Not Hotel Amsterdam: Secret Bookcase XL,De Baarsjes - Oud-West,0.915
+14574533,2861667,2981861,Hotel Not Hotel Amsterdam: Secret Bookcase Medium,Hotel Not Hotel Amsterdam: Secret Bookcase Small,De Baarsjes - Oud-West,0.907
+14574533,2981842,2981861,Hotel Not Hotel Amsterdam: Secret Bookcase XL,Hotel Not Hotel Amsterdam: Secret Bookcase Small,De Baarsjes - Oud-West,0.946
+14574533,45615277,45615306,Hotel Not Hotel Amsterdam: Mr de With,Hotel Not Hotel Amsterdam: Mrs de With,De Baarsjes - Oud-West,0.987
+14574533,46368959,46369075,Hotel Not Hotel Ams: The Blue House Upstairs,Hotel Not Hotel Ams: The Blue House Downstairs,De Baarsjes - Oud-West,0.933
+15712909,4278312,16050056,Delightfull spacious room in gorgeous home,Big delightfull spacious room in gorgeous home,Noord-West,0.955
+16898219,713667623231781051,718616204018680385,At Amstel (A) with private bathroom and parking,At Amstel (B) with private bathroom and parking,De Pijp - Rivierenbuurt,0.979
+18081564,612289973482163299,643315499225242586,Enjoy ShipStays in Amsterdam!,Enjoy ShipStays in Amsterdam!,Oud-Noord,1.0
+23060282,7523012,9181640,Cosy apartment in center of Amsterdam,Nice apartment in center of Amsterdam,De Baarsjes - Oud-West,0.919
+23886273,4640869,4655656,Bright Classic Amsterdam Attic – Modern & Private,Quiet Classic Amsterdam Attic  – Modern & Private,De Baarsjes - Oud-West,0.918
+24002310,4635416,4743636,Zimmer in einem charmanten Grachtenhaus (22),Zimmer in einem charmanten Grachtenhaus (32),Centrum-Oost,0.977
+24002310,4635416,8835898,Zimmer in einem charmanten Grachtenhaus (22),Zimmer in einem charmanten Grachtenhaus (23),Centrum-Oost,0.977
+24002310,4635416,43976148,Zimmer in einem charmanten Grachtenhaus (22),Zimmer in einem charmanten Grachtenhaus (31),Centrum-Oost,0.955
+24002310,4635416,1157743211356890484,Zimmer in einem charmanten Grachtenhaus (22),Zimmer in einem charmanten Grachtenhaus (41),Centrum-Oost,0.955
+24002310,4635416,1192497214286318857,Zimmer in einem charmanten Grachtenhaus (22),Zimmer in einem charmanten Grachtenhaus (33),Centrum-Oost,0.955
+24002310,4743636,8835898,Zimmer in einem charmanten Grachtenhaus (32),Zimmer in einem charmanten Grachtenhaus (23),Centrum-Oost,0.977
+24002310,4743636,43976148,Zimmer in einem charmanten Grachtenhaus (32),Zimmer in einem charmanten Grachtenhaus (31),Centrum-Oost,0.977
+24002310,4743636,1157743211356890484,Zimmer in einem charmanten Grachtenhaus (32),Zimmer in einem charmanten Grachtenhaus (41),Centrum-Oost,0.955
+24002310,4743636,1192497214286318857,Zimmer in einem charmanten Grachtenhaus (32),Zimmer in einem charmanten Grachtenhaus (33),Centrum-Oost,0.977
+24002310,8835898,43976148,Zimmer in einem charmanten Grachtenhaus (23),Zimmer in einem charmanten Grachtenhaus (31),Centrum-Oost,0.977
+24002310,8835898,1157743211356890484,Zimmer in einem charmanten Grachtenhaus (23),Zimmer in einem charmanten Grachtenhaus (41),Centrum-Oost,0.955
+24002310,8835898,1192497214286318857,Zimmer in einem charmanten Grachtenhaus (23),Zimmer in einem charmanten Grachtenhaus (33),Centrum-Oost,0.977
+24002310,43976148,1157743211356890484,Zimmer in einem charmanten Grachtenhaus (31),Zimmer in einem charmanten Grachtenhaus (41),Centrum-Oost,0.977
+24002310,43976148,1192497214286318857,Zimmer in einem charmanten Grachtenhaus (31),Zimmer in einem charmanten Grachtenhaus (33),Centrum-Oost,0.977
+24002310,1157743211356890484,1192497214286318857,Zimmer in einem charmanten Grachtenhaus (41),Zimmer in einem charmanten Grachtenhaus (33),Centrum-Oost,0.955
+24325696,1136211934910713257,1137571191964668074,Stylish apartment next to the Amstel river -Unit B,Stylish apartment next to the Amstel river -unit C,Oud-Oost,0.98
+24325696,1136211934910713257,1137577474670541553,Stylish apartment next to the Amstel river -Unit B,Stylish apartment next to the Amstel river-unit A,Oud-Oost,0.97
+24325696,1136211934910713257,1167338747035589608,Stylish apartment next to the Amstel river -Unit B,Stylish apartment next to the Amstel river- Unit D,Oud-Oost,0.96
+24325696,1136211934910713257,1167848742797848993,Stylish apartment next to the Amstel river -Unit B,Stylish apartment next to the Amstel river- Unit F,Oud-Oost,0.96
+24325696,1137571191964668074,1137577474670541553,Stylish apartment next to the Amstel river -unit C,Stylish apartment next to the Amstel river-unit A,Oud-Oost,0.97
+24325696,1137571191964668074,1167338747035589608,Stylish apartment next to the Amstel river -unit C,Stylish apartment next to the Amstel river- Unit D,Oud-Oost,0.96
+24325696,1137571191964668074,1167848742797848993,Stylish apartment next to the Amstel river -unit C,Stylish apartment next to the Amstel river- Unit F,Oud-Oost,0.96
+24325696,1137577474670541553,1167338747035589608,Stylish apartment next to the Amstel river-unit A,Stylish apartment next to the Amstel river- Unit D,Oud-Oost,0.97
+24325696,1137577474670541553,1167848742797848993,Stylish apartment next to the Amstel river-unit A,Stylish apartment next to the Amstel river- Unit F,Oud-Oost,0.97
+24325696,1167338747035589608,1167848742797848993,Stylish apartment next to the Amstel river- Unit D,Stylish apartment next to the Amstel river- Unit F,Oud-Oost,0.98
+30890942,6285243,12373532,"Cozy modern ""Loft"" apartment in canal district","Cozy modern ""Loft"" apartment in canal district",Centrum-Oost,1.0
+30890942,6285243,47017355,"Cozy modern ""Loft"" apartment in canal district","Cozy modern ""Loft XL"" apartment in canal district",Centrum-Oost,0.968
+30890942,6285243,47017385,"Cozy modern ""Loft"" apartment in canal district","Cozy modern ""Loft XL"" apartment in canal district",Centrum-Oost,0.968
+30890942,6285243,47573141,"Cozy modern ""Loft"" apartment in canal district","Cozy modern ""Loft"" apartment in canal district",Centrum-Oost,1.0
+30890942,6285243,47573699,"Cozy modern ""Loft"" apartment in canal district","Cozy modern ""Loft XL"" apartment in canal district",Centrum-Oost,0.968
+30890942,12373532,47017355,"Cozy modern ""Loft"" apartment in canal district","Cozy modern ""Loft XL"" apartment in canal district",Centrum-Oost,0.968
+30890942,12373532,47017385,"Cozy modern ""Loft"" apartment in canal district","Cozy modern ""Loft XL"" apartment in canal district",Centrum-Oost,0.968
+30890942,12373532,47573141,"Cozy modern ""Loft"" apartment in canal district","Cozy modern ""Loft"" apartment in canal district",Centrum-Oost,1.0
+30890942,12373532,47573699,"Cozy modern ""Loft"" apartment in canal district","Cozy modern ""Loft XL"" apartment in canal district",Centrum-Oost,0.968
+30890942,47017355,47017385,"Cozy modern ""Loft XL"" apartment in canal district","Cozy modern ""Loft XL"" apartment in canal district",Centrum-Oost,1.0
+30890942,47017355,47573141,"Cozy modern ""Loft XL"" apartment in canal district","Cozy modern ""Loft"" apartment in canal district",Centrum-Oost,0.968
+30890942,47017355,47573699,"Cozy modern ""Loft XL"" apartment in canal district","Cozy modern ""Loft XL"" apartment in canal district",Centrum-Oost,1.0
+30890942,47017385,47573141,"Cozy modern ""Loft XL"" apartment in canal district","Cozy modern ""Loft"" apartment in canal district",Centrum-Oost,0.968
+30890942,47017385,47573699,"Cozy modern ""Loft XL"" apartment in canal district","Cozy modern ""Loft XL"" apartment in canal district",Centrum-Oost,1.0
+30890942,47573141,47573699,"Cozy modern ""Loft"" apartment in canal district","Cozy modern ""Loft XL"" apartment in canal district",Centrum-Oost,0.968
+34561008,6605182,32735585,Cosy Prinsengracht Canal View Private Room – Suite,Cosy Prinsengracht Canal view private room - Suite,Centrum-Oost,0.98
+34561008,6605182,1477479082757316362,Cosy Prinsengracht Canal View Private Room – Suite,Cosy Prinsengracht Canal View Private Room,Centrum-Oost,0.913
+34561008,32735585,1477479082757316362,Cosy Prinsengracht Canal view private room - Suite,Cosy Prinsengracht Canal View Private Room,Centrum-Oost,0.913
+36232679,673720898016632693,673946976516346165,Private room #1 in shared apartment,Private room #2 in shared apartment,Gaasperdam - Driemond,0.971
+43614335,1135677357624088066,1138497323308629784,Storehouse Studio Boutique I,Storehouse Studio Boutique II,Centrum-West,0.982
+43614335,1135677357624088066,1140518732038208820,Storehouse Studio Boutique I,Storehouse Studio Boutique III,Centrum-West,0.966
+43614335,1138497323308629784,1140518732038208820,Storehouse Studio Boutique II,Storehouse Studio Boutique III,Centrum-West,0.983
+44168250,16341879,16342515,Saint Claire 1,Saint Claire 2,Centrum-West,0.929
+44168250,16341879,18906944,Saint Claire 1,Saint Claire 3,Centrum-West,0.929
+44168250,16342515,18906944,Saint Claire 2,Saint Claire 3,Centrum-West,0.929
+45969455,1389171554328068576,1471734596188640795,Lovely apartment in Amsterdam (4p),Lovely apartment in Amsterdam (2p),Zuid,0.971
+53465952,1252727715145070421,1279875835439593543,Stylish 1 BR in Amsterdam West,Stylish 2 BR in Amsterdam West,De Baarsjes - Oud-West,0.967
+56997633,21931660,39401306,Private suite next Westerpark,Cosy private suite next Westerpark!,Westerpark,0.906
+68338234,1164487743421809036,1266546961576620930,Mansion Suite 4,Mansion Suite 3,Centrum-West,0.933
+68338234,1164487743421809036,1266548368234534682,Mansion Suite 4,Mansion Suite 5,Centrum-West,0.933
+68338234,1164487743421809036,1320400513216976260,Mansion Suite 4,Mansion Suite 1,Centrum-West,0.933
+68338234,1164487743421809036,1320428553363361835,Mansion Suite 4,Mansion Suite 2,Centrum-West,0.933
+68338234,1266546961576620930,1266548368234534682,Mansion Suite 3,Mansion Suite 5,Centrum-West,0.933
+68338234,1266546961576620930,1320400513216976260,Mansion Suite 3,Mansion Suite 1,Centrum-West,0.933
+68338234,1266546961576620930,1320428553363361835,Mansion Suite 3,Mansion Suite 2,Centrum-West,0.933
+68338234,1266548368234534682,1320400513216976260,Mansion Suite 5,Mansion Suite 1,Centrum-West,0.933
+68338234,1266548368234534682,1320428553363361835,Mansion Suite 5,Mansion Suite 2,Centrum-West,0.933
+68338234,1320400513216976260,1320428553363361835,Mansion Suite 1,Mansion Suite 2,Centrum-West,0.933
+75415761,48514864,53090192,Amsterdam Sleeping under Stars- Free Parking!,Amsterdam Sleeping under Stars. Free Parking!,Noord-Oost,0.978
+117820649,32099173,32200213,Nice room in city West amsterdam,Nice room in city West Amsterdam,De Aker - Nieuw Sloten,1.0
+121291199,914210382987245677,914992848443554263,105 Hotel Jansen Bajeskwartier,102 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,914210382987245677,915003030359481568,105 Hotel Jansen Bajeskwartier,107 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,914210382987245677,915003385268939120,105 Hotel Jansen Bajeskwartier,111 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,914210382987245677,915004101944128782,105 Hotel Jansen Bajeskwartier,106 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,914210382987245677,915004744396875998,105 Hotel Jansen Bajeskwartier,101 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,914210382987245677,915009084305321394,105 Hotel Jansen Bajeskwartier,108 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,914210382987245677,919254924084233658,105 Hotel Jansen Bajeskwartier,112 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,914210382987245677,923688614069679644,105 Hotel Jansen Bajeskwartier,113 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,914210382987245677,923694614468536331,105 Hotel Jansen Bajeskwartier,114 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,914992848443554263,915003030359481568,102 Hotel Jansen Bajeskwartier,107 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,914992848443554263,915003385268939120,102 Hotel Jansen Bajeskwartier,111 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,914992848443554263,915004101944128782,102 Hotel Jansen Bajeskwartier,106 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,914992848443554263,915004744396875998,102 Hotel Jansen Bajeskwartier,101 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,914992848443554263,915009084305321394,102 Hotel Jansen Bajeskwartier,108 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,914992848443554263,919254924084233658,102 Hotel Jansen Bajeskwartier,112 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,914992848443554263,923688614069679644,102 Hotel Jansen Bajeskwartier,113 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,914992848443554263,923694614468536331,102 Hotel Jansen Bajeskwartier,114 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,915003030359481568,915003385268939120,107 Hotel Jansen Bajeskwartier,111 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,915003030359481568,915004101944128782,107 Hotel Jansen Bajeskwartier,106 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915003030359481568,915004744396875998,107 Hotel Jansen Bajeskwartier,101 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915003030359481568,915009084305321394,107 Hotel Jansen Bajeskwartier,108 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915003030359481568,919254924084233658,107 Hotel Jansen Bajeskwartier,112 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,915003030359481568,923688614069679644,107 Hotel Jansen Bajeskwartier,113 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,915003030359481568,923694614468536331,107 Hotel Jansen Bajeskwartier,114 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,915003385268939120,915004101944128782,111 Hotel Jansen Bajeskwartier,106 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,915003385268939120,915004744396875998,111 Hotel Jansen Bajeskwartier,101 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915003385268939120,915009084305321394,111 Hotel Jansen Bajeskwartier,108 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,915003385268939120,919254924084233658,111 Hotel Jansen Bajeskwartier,112 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915003385268939120,923688614069679644,111 Hotel Jansen Bajeskwartier,113 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915003385268939120,923694614468536331,111 Hotel Jansen Bajeskwartier,114 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915004101944128782,915004744396875998,106 Hotel Jansen Bajeskwartier,101 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915004101944128782,915009084305321394,106 Hotel Jansen Bajeskwartier,108 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915004101944128782,919254924084233658,106 Hotel Jansen Bajeskwartier,112 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,915004101944128782,923688614069679644,106 Hotel Jansen Bajeskwartier,113 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,915004101944128782,923694614468536331,106 Hotel Jansen Bajeskwartier,114 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,915004744396875998,915009084305321394,101 Hotel Jansen Bajeskwartier,108 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915004744396875998,919254924084233658,101 Hotel Jansen Bajeskwartier,112 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915004744396875998,923688614069679644,101 Hotel Jansen Bajeskwartier,113 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915004744396875998,923694614468536331,101 Hotel Jansen Bajeskwartier,114 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,915009084305321394,919254924084233658,108 Hotel Jansen Bajeskwartier,112 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,915009084305321394,923688614069679644,108 Hotel Jansen Bajeskwartier,113 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,915009084305321394,923694614468536331,108 Hotel Jansen Bajeskwartier,114 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.933
+121291199,919254924084233658,923688614069679644,112 Hotel Jansen Bajeskwartier,113 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,919254924084233658,923694614468536331,112 Hotel Jansen Bajeskwartier,114 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+121291199,923688614069679644,923694614468536331,113 Hotel Jansen Bajeskwartier,114 Hotel Jansen Bajeskwartier,Watergraafsmeer,0.967
+126245396,18263868,18423345,Luxurious private suite City center of Amsterdam,Luxurious private suite City center of Amsterdam,Centrum-West,1.0
+130649752,18871870,18886577,"Cozy room Amsterdam, Ensuitebathroom/Netflix/Bikes","Nice Room Amsterdam, EnsuiteBathroom/Netflix/Bikes",Geuzenveld - Slotermeer,0.94
+140775798,36617058,36627748,"Bed & Breakfast Zunderdorp, Studio 1","Bed & Breakfast Zunderdorp, Studio 2",Noord-Oost,0.972
+140775798,36617058,36628072,"Bed & Breakfast Zunderdorp, Studio 1","Bed & Breakfast Zunderdorp, Studio 3",Noord-Oost,0.972
+140775798,36627748,36628072,"Bed & Breakfast Zunderdorp, Studio 2","Bed & Breakfast Zunderdorp, Studio 3",Noord-Oost,0.972
+140775798,36628264,36632513,"Bed & Breakfast Zunderdorp, Family studio 4","Bed & Breakfast Zunderdorp, Family studio 5",Noord-Oost,0.977
+141677638,42269224,852720814859759442,Motor Yacht Almaz close to the centre of Amsterdam,Motor Yacht Amazone close to centre of Amsterdam,Buitenveldert - Zuidas,0.918
+141677638,44366979,852720814859759442,Motor Yacht Amstelle close to centre of Amsterdam,Motor Yacht Amazone close to centre of Amsterdam,Buitenveldert - Zuidas,0.907
+150677340,20952129,20952140,Romantic VIP suite & private Jacuzzi on top Crane,Romantic VIP suite & private Jacuzzi on top Crane,Oud-Noord,1.0
+150677340,20952129,20952152,Romantic VIP suite & private Jacuzzi on top Crane,Romantic VIP suite & private Jacuzzi on top Crane,Oud-Noord,1.0
+150677340,20952140,20952152,Romantic VIP suite & private Jacuzzi on top Crane,Romantic VIP suite & private Jacuzzi on top Crane,Oud-Noord,1.0
+161729978,1256320772760411726,1381922346679984275,Luxurious and Modern AP @ Amsterdam Oud-West,Luxurious and Modern AP @ Amsterdam Oud-West,De Baarsjes - Oud-West,1.0
+173784342,23332938,23363442,David's boat Amsterdam,David's boat Amsterdam,Centrum-Oost,1.0
+174715695,23425775,908314679779161163,Private mews studio near Vondelpark & Museums,Private mews studio near Vondelpark & museums,De Baarsjes - Oud-West,1.0
+175315662,1014909655491452101,1064571268497127340,InnAmsterdam4U Bed and breakfast,Innamsterdam4U bed and breakfast,Zuid,1.0
+176320082,23777372,33865629,Room Nicole (not for parties) Amsterdam Center,Room Charlotte (not for parties) Amsterdam center,Centrum-Oost,0.905
+176320082,23777372,548208029251203092,Room Nicole (not for parties) Amsterdam Center,Room Michelle (not for parties) Amsterdam center,Centrum-Oost,0.936
+176320082,33865629,548208029251203092,Room Charlotte (not for parties) Amsterdam center,Room Michelle (not for parties) Amsterdam center,Centrum-Oost,0.907
+176320082,606427189986295048,727328895429365423,IRU (Room not for parties),JONI (Room not for parties),Centrum-Oost,0.906
+186119073,24628192,24732648,Room By City Center with Free Bikes 2,Room By City Center With Free Bikes 1,De Pijp - Rivierenbuurt,0.973
+198405490,1141218789120396947,1417841046436653347,Luxurious 4-Room Water Villa in Amsterdam,Luxurious 4-Room Water Villa in Amsterdam,IJburg - Zeeburgereiland,1.0
+198405490,1315062659347900527,1325267216974796158,Elegant 3-Room Apartment w/Garden in City Center,Modern 3-Room Apartment w/Garden in City Center,De Pijp - Rivierenbuurt,0.905
+198405490,1467383363683784743,1467394145651053990,Charming Apartment in the Heart of Amsterdam,Charming Apartment in the Heart of Amsterdam,De Baarsjes - Oud-West,1.0
+198469799,1479900104027044547,1479929951340348365,Cozy Amsterdam South Apartment,Cozy Amsterdam South Apartment,Buitenveldert - Zuidas,1.0
+198469799,1479900104027044547,1479938849392299011,Cozy Amsterdam South Apartment,Cozy Amsterdam South Apartment,Buitenveldert - Zuidas,1.0
+198469799,1479929951340348365,1479938849392299011,Cozy Amsterdam South Apartment,Cozy Amsterdam South Apartment,Buitenveldert - Zuidas,1.0
+218582446,1145422775904303199,1145444486856229903,Numa | Medium Studio with Kitchen,Numa | Medium Duplex Studio with Kitchen,Centrum-Oost,0.904
+219618697,1153539628538521069,1153548759378035590,"Numa | L 1 Bedroom Apartment, Sofa Bed, Canal view","Numa | 2 Bedroom Apartment - Sofa Bed, Canal view",Westerpark,0.929
+221337240,1115917564209286383,1115920950085038102,Numa | XL 2 Bedroom Apartment with Sofa Bed,Numa | Large 2 Bedroom Apartment with Sofa Bed,Centrum-West,0.944
+224019594,29776071,29901220,"The Old Canal House: studio, right in center !","The Old Canal House: suite, right in center!",Centrum-West,0.911
+226622106,1122466430682712738,1122467939556628115,Numa | Large 1 Bedroom Apartment with Sofa Bed,Numa | Large 2 Bedroom Apartment with Sofa Bed,Centrum-Oost,0.978
+228056341,30374406,30823357,"Private accommodation in City Centre, 2nd floor","Private accommodation  in City Centre, 1st floor",Centrum-Oost,0.926
+229196646,1096861088223294820,1096863104966096054,Numa | 1 Bedroom Apartment with Sofa Bed,Numa | 1 Bedroom Apartment with AC and Sofa Bed,Oud-Oost,0.92
+229196646,1096865013183728897,1096869610080746696,Numa | 2 Bedroom Apartment - Basement Duplex,Numa | 2 Bedroom Apartment w/ AC - Basement Duplex,Oud-Oost,0.936
+237150404,31944927,31945032,Bed in 4 Bed Dorm Ensuite,Bed in 6 Bed Dorm Ensuite,Centrum-West,0.96
+237150404,1278214880329475757,1278219041905353682,Queensized Bunk Bed in 32 Bed,Queensized Bunk Bed in a 18 Bed,Centrum-West,0.9
+237150404,1278214880329475757,1278220666649927288,Queensized Bunk Bed in 32 Bed,Queensized Bunk Bed in 16 Bed,Centrum-West,0.931
+237150404,1278214880329475757,1278221904694054295,Queensized Bunk Bed in 32 Bed,Queensized Bunk Bed in 14 Bed,Centrum-West,0.931
+237150404,1278214880329475757,1278223921864795393,Queensized Bunk Bed in 32 Bed,Queensize Bunk Bed in 12 Bed,Centrum-West,0.947
+237150404,1278214880329475757,1278225235190150817,Queensized Bunk Bed in 32 Bed,Queensized Bunk Bed in 10 Bed,Centrum-West,0.931
+237150404,1278214880329475757,1278227287542802193,Queensized Bunk Bed in 32 Bed,Queensized Bunk Bed in 6 Bed,Centrum-West,0.947
+237150404,1278219041905353682,1278220666649927288,Queensized Bunk Bed in a 18 Bed,Queensized Bunk Bed in 16 Bed,Centrum-West,0.933
+237150404,1278219041905353682,1278221904694054295,Queensized Bunk Bed in a 18 Bed,Queensized Bunk Bed in 14 Bed,Centrum-West,0.933
+237150404,1278219041905353682,1278223921864795393,Queensized Bunk Bed in a 18 Bed,Queensize Bunk Bed in 12 Bed,Centrum-West,0.915
+237150404,1278219041905353682,1278225235190150817,Queensized Bunk Bed in a 18 Bed,Queensized Bunk Bed in 10 Bed,Centrum-West,0.933
+237150404,1278219041905353682,1278227287542802193,Queensized Bunk Bed in a 18 Bed,Queensized Bunk Bed in 6 Bed,Centrum-West,0.915
+237150404,1278220666649927288,1278221904694054295,Queensized Bunk Bed in 16 Bed,Queensized Bunk Bed in 14 Bed,Centrum-West,0.966
+237150404,1278220666649927288,1278223921864795393,Queensized Bunk Bed in 16 Bed,Queensize Bunk Bed in 12 Bed,Centrum-West,0.947
+237150404,1278220666649927288,1278225235190150817,Queensized Bunk Bed in 16 Bed,Queensized Bunk Bed in 10 Bed,Centrum-West,0.966
+237150404,1278220666649927288,1278227287542802193,Queensized Bunk Bed in 16 Bed,Queensized Bunk Bed in 6 Bed,Centrum-West,0.982
+237150404,1278221904694054295,1278223921864795393,Queensized Bunk Bed in 14 Bed,Queensize Bunk Bed in 12 Bed,Centrum-West,0.947
+237150404,1278221904694054295,1278225235190150817,Queensized Bunk Bed in 14 Bed,Queensized Bunk Bed in 10 Bed,Centrum-West,0.966
+237150404,1278221904694054295,1278227287542802193,Queensized Bunk Bed in 14 Bed,Queensized Bunk Bed in 6 Bed,Centrum-West,0.947
+237150404,1278223921864795393,1278225235190150817,Queensize Bunk Bed in 12 Bed,Queensized Bunk Bed in 10 Bed,Centrum-West,0.947
+237150404,1278223921864795393,1278227287542802193,Queensize Bunk Bed in 12 Bed,Queensized Bunk Bed in 6 Bed,Centrum-West,0.929
+237150404,1278225235190150817,1278227287542802193,Queensized Bunk Bed in 10 Bed,Queensized Bunk Bed in 6 Bed,Centrum-West,0.947
+237150727,31945078,45072261,Bed in 6 Bed Dorm,Bed in 8 Bed Dorm,Zuid,0.941
+237150727,1254305005962715901,1254307230400831811,Private 6 Bed Room,Private 8 Bed Room,Zuid,0.944
+237150727,1254305005962715901,1254313767119142672,Private 6 Bed Room,Private 3 Bed Room,Zuid,0.944
+237150727,1254307230400831811,1254313767119142672,Private 8 Bed Room,Private 3 Bed Room,Zuid,0.944
+237150727,1254311275711126953,1254312480546959293,Private 6 Bed Ensuite Room,Private 4 Bed Ensuite Room,Zuid,0.962
+237371423,43707658,43709001,Eco-friendly Double king bed Room at Westerpark,Eco-friendly Double king bed Room at Westerpark,Westerpark,1.0
+241644101,32234104,32234250,One Bedroom Apartment at Wittenberg by Cove,One Bedroom Twin Apartment at Wittenberg  by Cove,Centrum-Oost,0.935
+241644101,32234104,32234710,One Bedroom Apartment at Wittenberg by Cove,Two Bedroom Apartment at Wittenberg by Cove,Centrum-Oost,0.953
+241644101,32234536,32235074,1-Bedroom Superior Apartment at Wittenberg by Cove,2-Bedroom Superior Apartment at Wittenberg by Cove,Centrum-Oost,0.98
+241644101,32234583,32235313,1-Bed Mezzanine Apartment at Wittenberg by Cove,3-Bed Mezzanine Apartment at Wittenberg by Cove,Centrum-Oost,0.979
+241644101,32235074,32235546,2-Bedroom Superior Apartment at Wittenberg by Cove,2-Bedroom Duplex Apartment at Wittenberg  by Cove,Centrum-Oost,0.909
+243878598,45539425,45539504,Sleeping in a Church - Shared Pod for 1 at Bunk,Sleeping in a Church - Shared Pod for 2 at Bunk,Oud-Noord,0.979
+243878598,45539565,45539870,Sleeping in a Church - Room + + at BUNK,Sleeping in a Church - Room for 5 at Bunk,Oud-Noord,0.925
+243878598,45539609,45539926,Sleeping in a Church - Room for 4 Family at Bunk,Sleeping in a Church - Room for 4 Friends at Bunk,Oud-Noord,0.907
+243878598,45539647,45539684,Sleeping in a Church - 14sqm Epic room + at Bunk,Sleeping in a Church - 10sqm Basic room at Bunk,Oud-Noord,0.905
+243878598,45539647,45539735,Sleeping in a Church - 14sqm Epic room + at Bunk,Sleeping in a Church - 14sqm Epic room at Bunk,Oud-Noord,0.979
+243878598,45539647,45539791,Sleeping in a Church - 14sqm Epic room + at Bunk,Sleeping in a Church- 14sqm Most Epic room at Bunk,Oud-Noord,0.918
+243878598,45539684,45539735,Sleeping in a Church - 10sqm Basic room at Bunk,Sleeping in a Church - 14sqm Epic room at Bunk,Oud-Noord,0.925
+243878598,45539735,45539791,Sleeping in a Church - 14sqm Epic room at Bunk,Sleeping in a Church- 14sqm Most Epic room at Bunk,Oud-Noord,0.938
+245267147,32624963,32624973,ClinkNoord - Private single en-suite room,ClinkNoord - Private Double En-Suite Room,Oud-Noord,0.902
+273266448,36338125,36586486,Luxe en grote appartement 625,Luxe en grote appartement 626,De Baarsjes - Oud-West,0.966
+273266448,36338125,36824667,Luxe en grote appartement 625,Luxe en grote appartement 623,De Baarsjes - Oud-West,0.966
+273266448,36338125,36829748,Luxe en grote appartement 625,Luxe en grote appartement 624,De Baarsjes - Oud-West,0.966
+273266448,36586486,36824667,Luxe en grote appartement 626,Luxe en grote appartement 623,De Baarsjes - Oud-West,0.966
+273266448,36586486,36829748,Luxe en grote appartement 626,Luxe en grote appartement 624,De Baarsjes - Oud-West,0.966
+273266448,36824667,36829748,Luxe en grote appartement 623,Luxe en grote appartement 624,De Baarsjes - Oud-West,0.966
+273266448,43713874,43756155,Unieke verblijf in een Amsterdamse monument 532,Unieke verblijf in een Amsterdamse monument 531,De Baarsjes - Oud-West,0.979
+273266448,1050197244640065466,1148685325794487219,Chasse Grand Deluxe 116,Chasse Grand Deluxe 217,Watergraafsmeer,0.913
+280028016,1434655709780474394,1434789574593129880,"Room, Shared Apartment in Amsterdam Noord 2","2 Room, Shared Apartment in Amsterdam Noord 2",Noord-Oost,0.977
+281658595,38170545,38170899,1-Bedroom Apartment | The July - Boat & Co,2-Bedroom Apartment | The July - Boat & Co,Westerpark,0.976
+289104253,1157223771943768879,1157234550103521929,Numa | 1-Bedroom Apartment w/ Sofabed,Numa | Large 1-Bedroom Apartment w/ Sofabed,Oostelijk Havengebied - Indische Buurt,0.925
+289104253,1157223771943768879,1157237003172680969,Numa | 1-Bedroom Apartment w/ Sofabed,Numa | XL 1-Bedroom Apartment w/ Sofabed,Oostelijk Havengebied - Indische Buurt,0.961
+289104253,1157223771943768879,1157239204189836048,Numa | 1-Bedroom Apartment w/ Sofabed,Numa | XL 2-Bedroom Apartment w/ Sofabed,Oostelijk Havengebied - Indische Buurt,0.935
+289104253,1157223771943768879,1212195625542621609,Numa | 1-Bedroom Apartment w/ Sofabed,Numa | 1-Bedroom (4 PAX) Apartment w/ Sofabed,Oostelijk Havengebied - Indische Buurt,0.902
+289104253,1157234550103521929,1157237003172680969,Numa | Large 1-Bedroom Apartment w/ Sofabed,Numa | XL 1-Bedroom Apartment w/ Sofabed,Oostelijk Havengebied - Indische Buurt,0.94
+289104253,1157234550103521929,1157239204189836048,Numa | Large 1-Bedroom Apartment w/ Sofabed,Numa | XL 2-Bedroom Apartment w/ Sofabed,Oostelijk Havengebied - Indische Buurt,0.916
+289104253,1157237003172680969,1157239204189836048,Numa | XL 1-Bedroom Apartment w/ Sofabed,Numa | XL 2-Bedroom Apartment w/ Sofabed,Oostelijk Havengebied - Indische Buurt,0.975
+303597180,39529278,39529472,"Hoxton Amsterdam, Cosy Room","Hoxton Amsterdam, Roomy Room",Centrum-West,0.909
+312657345,40427718,40428175,Signature Studio in the Picturesque Canal District,Signature Suite in the Picturesque Canal District,Centrum-West,0.929
+323946609,41258369,43233137,Private Vacation Apartment #8 in ArtHotel by metro,Private Vacation Apartment #6 in ArtHotel by metro,Bijlmer-Centrum,0.98
+323946609,41258369,43282793,Private Vacation Apartment #8 in ArtHotel by metro,Private Vacation Apartment #4 in ArtHotel by metro,Bijlmer-Centrum,0.98
+323946609,41258369,44654017,Private Vacation Apartment #8 in ArtHotel by metro,Private Vacation Apartment #5 in ArtHotel by Metro,Bijlmer-Centrum,0.98
+323946609,43233137,43282793,Private Vacation Apartment #6 in ArtHotel by metro,Private Vacation Apartment #4 in ArtHotel by metro,Bijlmer-Centrum,0.98
+323946609,43233137,44654017,Private Vacation Apartment #6 in ArtHotel by metro,Private Vacation Apartment #5 in ArtHotel by Metro,Bijlmer-Centrum,0.98
+323946609,43282793,44654017,Private Vacation Apartment #4 in ArtHotel by metro,Private Vacation Apartment #5 in ArtHotel by Metro,Bijlmer-Centrum,0.98
+345090941,43719104,43719459,"Unique canal houseboat, Amsterdam top spot (2)","Unique canal houseboat,  Amsterdam top spot (1)",Centrum-Oost,0.968
+363449935,45051672,45051990,Eco-friendly Double Room in Museum Quarter,Eco-friendly Double King Room in Museum Quarter,Zuid,0.944
+363449935,45051672,45052084,Eco-friendly Double Room in Museum Quarter,Eco-friendly Triple Room in Museum Quarter,Zuid,0.905
+364305280,659141842477060387,659142377494090020,6E - Congress Centre Apartments - street/riverview,8E - Congress Centre Apartments - street/riverview,De Pijp - Rivierenbuurt,0.98
+364305280,659141842477060387,659152547163247876,6E - Congress Centre Apartments - street/riverview,8C - Congress Centre Apartments - street/riverview,De Pijp - Rivierenbuurt,0.96
+364305280,659141842477060387,659156923985848276,6E - Congress Centre Apartments - street/riverview,6C - Congress Centre Apartments - street/riverview,De Pijp - Rivierenbuurt,0.98
+364305280,659142377494090020,659152547163247876,8E - Congress Centre Apartments - street/riverview,8C - Congress Centre Apartments - street/riverview,De Pijp - Rivierenbuurt,0.98
+364305280,659142377494090020,659156923985848276,8E - Congress Centre Apartments - street/riverview,6C - Congress Centre Apartments - street/riverview,De Pijp - Rivierenbuurt,0.96
+364305280,659151646329419738,735240116586837877,4D - Congress Centre Apartments - French balcony,4B - Congress Centre Apartments - French balcony,De Pijp - Rivierenbuurt,0.979
+364305280,659152081757704200,659157967557452249,8B - Congress Centre Apartments - private balcony,6B - Congress Centre Apartments - private balcony,De Pijp - Rivierenbuurt,0.98
+364305280,659152547163247876,659156923985848276,8C - Congress Centre Apartments - street/riverview,6C - Congress Centre Apartments - street/riverview,De Pijp - Rivierenbuurt,0.98
+364305280,659154815042625820,1304089466376282827,8D - Congress Centre Apartments - balcony,6D - Congress centre apartments - balcony,De Pijp - Rivierenbuurt,0.976
+364305280,659155409426615865,681817217484871420,6F - Congress Centre Apartments - roof terrace,8F - Congress Centre Apartments - roof terrace,De Pijp - Rivierenbuurt,0.978
+364305280,659155409426615865,797695208525378278,6F - Congress Centre Apartments - roof terrace,4F - Congress Centre Apartments - roof terrace,De Pijp - Rivierenbuurt,0.978
+364305280,681812617695270292,681815840934544708,4C - Congress Centre Apartments - river/streetview,4E - Congress Centre Apartments - river/streetview,De Pijp - Rivierenbuurt,0.98
+364305280,681817217484871420,797695208525378278,8F - Congress Centre Apartments - roof terrace,4F - Congress Centre Apartments - roof terrace,De Pijp - Rivierenbuurt,0.978
+366607134,49466684,49484720,Sonder Park House | Single Room,Sonder Park House | Twin Single Room,Zuid,0.925
+366607134,49484600,49484677,Sonder Park House | Spacious Double Room,Sonder Park House | Superior Double Room,Zuid,0.9
+367808546,45463326,45695711,"Private Twin Room, Euphemia Hotel , city centre","Private Triple Room, Euphemia Hotel , city centre",Centrum-Oost,0.938
+367808546,45464344,45695711,"Private Double Room, Euphemia Hotel , city centre","Private Triple Room, Euphemia Hotel , city centre",Centrum-Oost,0.918
+367808546,45464448,45744936,"Private 4 person room, Euphemia Hotel, city center","Private 5 Person Room, Euphemia Hotel, city centre",Centrum-Oost,0.96
+369191693,45589540,45589621,The Hendrick's Hotel: High King Quarters,The Hendrick's Hotel: King Quarters,Centrum-Oost,0.933
+369938358,45662922,596984492753143173,Prinsen Suites ||,Prinsen Suites |||,Centrum-Oost,0.971
+375961673,46478635,46592046,Cityden | 1-Bedroom Apartment | Aparthotel,Cityden | 2-Bedroom Apartment | Aparthotel,Bos en Lommer,0.976
+375961673,46478635,46592126,Cityden | 1-Bedroom Apartment | Aparthotel,Cityden | 3-Bedroom Apartment | Aparthotel,Bos en Lommer,0.976
+375961673,46478635,1386776872850768075,Cityden | 1-Bedroom Apartment | Aparthotel,Cityden | 2-Bedroom Apartment XS | Aparthotel,Bos en Lommer,0.943
+375961673,46591961,46591985,Cityden | Studio | Aparthotel,Cityden | Studio XL | Aparthotel,Bos en Lommer,0.951
+375961673,46592046,46592073,Cityden | 2-Bedroom Apartment | Aparthotel,Cityden | 2Bed & 2Bathroom Apartment | Aparthotel,Bos en Lommer,0.901
+375961673,46592046,46592126,Cityden | 2-Bedroom Apartment | Aparthotel,Cityden | 3-Bedroom Apartment | Aparthotel,Bos en Lommer,0.976
+375961673,46592046,1386776872850768075,Cityden | 2-Bedroom Apartment | Aparthotel,Cityden | 2-Bedroom Apartment XS | Aparthotel,Bos en Lommer,0.966
+375961673,46592126,1386776872850768075,Cityden | 3-Bedroom Apartment | Aparthotel,Cityden | 2-Bedroom Apartment XS | Aparthotel,Bos en Lommer,0.943
+375961673,46592145,46592190,Cityden | Penthouse + Roof Terrace | Aparthotel,Cityden | Penthouse XL + Roof Terrace | Aparthotel,Bos en Lommer,0.969
+391929878,48598128,48668767,Authentic Farmhouse The Vergulden Eenhoorn 1,Authentic Farmhouse The Vergulden Eenhoorn 2,Watergraafsmeer,0.977
+391929878,48598128,48668901,Authentic Farmhouse The Vergulden Eenhoorn 1,Authentic Farmhouse The Vergulden Eenhoorn 3,Watergraafsmeer,0.977
+391929878,48598128,48668956,Authentic Farmhouse The Vergulden Eenhoorn 1,Authentic Farmhouse The Vergulden Eenhoorn 4,Watergraafsmeer,0.977
+391929878,48668767,48668901,Authentic Farmhouse The Vergulden Eenhoorn 2,Authentic Farmhouse The Vergulden Eenhoorn 3,Watergraafsmeer,0.977
+391929878,48668767,48668956,Authentic Farmhouse The Vergulden Eenhoorn 2,Authentic Farmhouse The Vergulden Eenhoorn 4,Watergraafsmeer,0.977
+391929878,48668901,48668956,Authentic Farmhouse The Vergulden Eenhoorn 3,Authentic Farmhouse The Vergulden Eenhoorn 4,Watergraafsmeer,0.977
+398261845,49473475,49473775,Singel Hotel Amsterdam: Double Room Canal View,Singel Hotel Amsterdam: Triple Room Canal View,Centrum-West,0.913
+398261845,49473717,49473775,Singel Hotel Amsterdam: Twin Room Canal View,Singel Hotel Amsterdam: Triple Room Canal View,Centrum-West,0.933
+401163260,49940198,49940274,Q-Factory Hotel: The Balcony,Q-Factory Hotel: The Balcony for 3,Oud-Oost,0.903
+401163260,49940338,49940408,Q-Factory Hotel: The Artist,Q-Factory Hotel: The Artist for 4,Oud-Oost,0.9
+407017762,50383849,50452284,Citiez Hotel Amsterdam: Small Double Room,Citiez Hotel Amsterdam: Small Triple Room,Osdorp,0.902
+407017762,50452284,50452369,Citiez Hotel Amsterdam: Small Triple Room,Citiez Hotel Amsterdam: Small Family Room,Osdorp,0.902
+421003698,51984973,51999409,Stijlvolle kamer aan straat in centrum met privacy,Stijlvolle kamer aan tuin in centrum met privacy,Centrum-Oost,0.918
+428344496,53391192,53391338,Catalonia Vondel Amsterdam 4* - Executive room,Catalonia Vondel Amsterdam 4* - Executive Premium,De Baarsjes - Oud-West,0.926
+436866830,54188619,54189209,Canal View Apartment | Amsterdam Canal Suites,Garden View Apartement | Amsterdam Canal Suites,Centrum-Oost,0.913
+460700360,633897525764451161,666549873738661916,High-end boutique studio near city center!,High-end boutique studio near city center!,Slotervaart,1.0
+460700360,656411139345937864,656411620862616177,High-end boutique apartment near city center!,High-end boutique apartment near city center!,Slotervaart,1.0
+488984558,769460764152625515,769498578801201685,"Dubbel kamer, ontbijt is inbegrepen.","Dubbel kamer, ontbijt is inbegrepen.",Centrum-West,1.0
+488984558,769460764152625515,771604446735535557,"Dubbel kamer, ontbijt is inbegrepen.","Dubbel kamer, ontbijt is inbegrepen.",Centrum-West,1.0
+488984558,769460764152625515,771609212449133892,"Dubbel kamer, ontbijt is inbegrepen.","Dubbel kamer, ontbijt is inbegrepen.",Centrum-West,1.0
+488984558,769460764152625515,771611358606779936,"Dubbel kamer, ontbijt is inbegrepen.","Dubbel kamer, ontbijt is inbegrepen.",Centrum-West,1.0
+488984558,769483610559319327,771619151759198939,"Singel Room, ontbijt is inbegrepen.","Singel Room, ontbijt is inbegrepen.",Centrum-West,1.0
+488984558,769498578801201685,771604446735535557,"Dubbel kamer, ontbijt is inbegrepen.","Dubbel kamer, ontbijt is inbegrepen.",Centrum-West,1.0
+488984558,769498578801201685,771609212449133892,"Dubbel kamer, ontbijt is inbegrepen.","Dubbel kamer, ontbijt is inbegrepen.",Centrum-West,1.0
+488984558,769498578801201685,771611358606779936,"Dubbel kamer, ontbijt is inbegrepen.","Dubbel kamer, ontbijt is inbegrepen.",Centrum-West,1.0
+488984558,771604446735535557,771609212449133892,"Dubbel kamer, ontbijt is inbegrepen.","Dubbel kamer, ontbijt is inbegrepen.",Centrum-West,1.0
+488984558,771604446735535557,771611358606779936,"Dubbel kamer, ontbijt is inbegrepen.","Dubbel kamer, ontbijt is inbegrepen.",Centrum-West,1.0
+488984558,771609212449133892,771611358606779936,"Dubbel kamer, ontbijt is inbegrepen.","Dubbel kamer, ontbijt is inbegrepen.",Centrum-West,1.0
+493729292,794876862606823411,799131620624616354,"151 SUPERlocated Canalhouse Room, private bathroom","65 superLOCATED CANALhouse Room, private bathroom",Centrum-West,0.97
+493729292,799120312632946937,799131634455155307,299 TOPlocated Canalhouse Room private bathroom,"284 topLOCATED CANALhouse Room, private bathroom",Centrum-West,0.947
+502914333,1329014944164431414,1329023480286069949,Nice Private Room for 6 Persons.,"Nice Private Room For 6 Persons,",Oud-Noord,0.969
+503491020,38169856,49725678,Deluxe Studio with Private Kitchen,Deluxe Studio with Private Kitchen,Oud-Oost,1.0
+510741608,872834495532298885,933188132506826453,Albert Cuyp III A Studio Amsterdam,Albert Cuyp III B Studio Amsterdam,De Pijp - Rivierenbuurt,0.971
+517022971,901523208967589679,1295796154415710000,"Spacious apartment, incl. Garden","Spacious apartment, incl. garden",Zuid,1.0
+517505198,903478087236866407,1119827067024238086,B&B House of Straw Amsterdam - The Budget Room,B&B House of Straw Amsterdam - The Big Room,IJburg - Zeeburgereiland,0.944
+528387004,1009947098347990641,1020339493261692070,Shore Studio 31,Shore Studio 33,IJburg - Zeeburgereiland,0.933
+557958396,1074516926291821917,1074517080728596948,B&B Felix De Pijp Amsterdam apartment 1,B&B Felix De Pijp Amsterdam apartment 2,De Pijp - Rivierenbuurt,0.974
+560847464,1087603217418531397,1092571777949392902,Bright room for families and friends in A'dam 1,Bright Room for families and friends in A'dam 2,Oostelijk Havengebied - Indische Buurt,0.979
+560847464,1087603217418531397,1202094071344574920,Bright room for families and friends in A'dam 1,Bright room for families and friends in A'dam 3,Oostelijk Havengebied - Indische Buurt,0.979
+560847464,1092571777949392902,1202094071344574920,Bright Room for families and friends in A'dam 2,Bright room for families and friends in A'dam 3,Oostelijk Havengebied - Indische Buurt,0.979
+665458833,1304640454956860244,1376287696249797306,1909 Classic Sailboat Amsterdam,1909 Classic Sailboat Amsterdam,Oud-Noord,1.0
+665683331,1305712059252027252,1386811877850253545,Private Room at Carmen,Private Room at Carmen,Centrum-Oost,1.0
+669257810,1321694403819963761,1321726176984277753,Safari Lodge Amsterdam 1,Safari Lodge Amsterdam 2,Geuzenveld - Slotermeer,0.958
+669257810,1321694403819963761,1321730052306419558,Safari Lodge Amsterdam 1,Safari Lodge Amsterdam 3,Geuzenveld - Slotermeer,0.958
+669257810,1321726176984277753,1321730052306419558,Safari Lodge Amsterdam 2,Safari Lodge Amsterdam 3,Geuzenveld - Slotermeer,0.958
+677835907,1410702780534537097,1410771583592623448,Orginal dutch houseboat city center 'WIE',Orginal dutch houseboat city center 'ZIJ',Centrum-West,0.951
+685128094,1399784536775928605,1399787391681459463,Single Room - Stairway access - Non Refundable,Twin Room - Stairway acces - Non Refundable,Centrum-Oost,0.921
+685128094,1399787391681459463,1399789556052125162,Twin Room - Stairway acces - Non Refundable,Twin Room Annex - Stairway acces - Non Refundable,Centrum-Oost,0.935
+695437936,1420836562573098758,1420836571368647336,Premium Circle Room City View by The Diamond Hotel,Circle Room City View by The Diamond Hotel,Centrum-Oost,0.913
+700643286,1441098980682635362,1455602857413933812,The Elephant Hostel - Mixed Dorm 24 Beds,The Elephant Hostel - Mixed Dorm 16 Beds,Centrum-Oost,0.95
+700643286,1441098980682635362,1466582576358642198,The Elephant Hostel - Mixed Dorm 24 Beds,The Elephant Hostel - Mixed Dorm 6 Beds,Centrum-Oost,0.962
+700643286,1455602857413933812,1466582576358642198,The Elephant Hostel - Mixed Dorm 16 Beds,The Elephant Hostel - Mixed Dorm 6 Beds,Centrum-Oost,0.987
+700643286,1457881431430893624,1466532444379015921,The Elephant Hostel - Ladies Only Dorm 15 Beds,The Elephant Hostel - Ladies Only Dorm 12 Beds,Centrum-Oost,0.978
+700643286,1457881431430893624,1466549302561569595,The Elephant Hostel - Ladies Only Dorm 15 Beds,The Elephant Hostel - Ladies Only Dorm 9 Beds,Centrum-Oost,0.967
+700643286,1466503304581567181,1466511329211833434,The Elephant Hostel - Ensuite Private Room 2 Beds,The Elephant Hostel - Ensuite Private Room 5 Beds,Centrum-Oost,0.98
+700643286,1466503304581567181,1466519775490224634,The Elephant Hostel - Ensuite Private Room 2 Beds,The Elephant Hostel - Ensuite Private Room 3 Beds,Centrum-Oost,0.98
+700643286,1466503304581567181,1466563739528463652,The Elephant Hostel - Ensuite Private Room 2 Beds,The Elephant Hostel - Ensuite Private 6 Beds,Centrum-Oost,0.925
+700643286,1466511329211833434,1466519775490224634,The Elephant Hostel - Ensuite Private Room 5 Beds,The Elephant Hostel - Ensuite Private Room 3 Beds,Centrum-Oost,0.98
+700643286,1466511329211833434,1466563739528463652,The Elephant Hostel - Ensuite Private Room 5 Beds,The Elephant Hostel - Ensuite Private 6 Beds,Centrum-Oost,0.925
+700643286,1466519775490224634,1466563739528463652,The Elephant Hostel - Ensuite Private Room 3 Beds,The Elephant Hostel - Ensuite Private 6 Beds,Centrum-Oost,0.925
+700643286,1466532444379015921,1466549302561569595,The Elephant Hostel - Ladies Only Dorm 12 Beds,The Elephant Hostel - Ladies Only Dorm 9 Beds,Centrum-Oost,0.967

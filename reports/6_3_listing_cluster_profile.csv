@@ -1,0 +1,4 @@
+cluster,listing_count,median_price,avg_availability_rate,median_reviews_per_month,avg_rating,median_accommodates,median_bedrooms,median_host_listings,dominant_room_type
+0,3553,185.0,0.42122304515959885,0.69,4.862731305449937,2.0,1.0,1.0,entire home/apt
+1,1965,322.0,0.3983896266861863,0.46,4.860957810718358,4.0,2.0,1.0,entire home/apt
+2,297,185.0,0.5411097274110972,0.955,4.369545454545454,2.0,1.0,13.0,entire home/apt

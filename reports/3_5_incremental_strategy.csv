@@ -1,0 +1,5 @@
+dataset,incremental_key,strategy
+listings,listing_id + scrape_date,Store each scrape as a new snapshot instead of overwriting old listing state.
+calendar,listing_id + date,Upsert changed listing-date rows and keep latest availability values.
+reviews,review_id,Append only new reviews because review ids should be stable and unique.
+metadata,pipeline_run_id,"Track run timestamp, input signature, row counts, output paths, and status."

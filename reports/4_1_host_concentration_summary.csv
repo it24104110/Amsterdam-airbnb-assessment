@@ -1,0 +1,6 @@
+metric,value
+total_hosts,9201.0
+single_listing_hosts,8623.0
+multi_listing_hosts,578.0
+top_5_hosts_listing_share,0.011
+top_10_hosts_listing_share,0.017

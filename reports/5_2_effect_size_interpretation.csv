@@ -1,0 +1,6 @@
+test_id,question,test_used,test_statistic,p_value,effect_size,effect_size_name,decision,statistical_significance,practical_effect_size
+H1,Do entire-home listings have higher prices than private rooms?,Welch two-sample t-test,5.906162847980592,3.7117863641052117e-09,0.1053342472703897,Cohen's d,Reject null hypothesis,statistically significant,very small
+H2,Do superhost listings have higher review scores than non-superhost listings?,Welch two-sample t-test,5.122552777942661,3.1397002459310415e-07,0.1004008106718465,Cohen's d,Reject null hypothesis,statistically significant,very small
+H3,Do listings with more than 10 reviews have different prices?,Welch two-sample t-test,-3.072588365282759,0.0021419192810036,-0.083422705196718,Cohen's d,Reject null hypothesis,statistically significant,very small
+H4,Do neighbourhood prices differ significantly?,One-way ANOVA with Kruskal-Wallis robustness check,10.851243258110374,2.4552471200450033e-34,0.0358835934045695,Eta squared,Reject null hypothesis,statistically significant,small
+H5,Are weekend and weekday calendar prices different?,Not run,,,,Not applicable,Not testable because calendar prices are missing,not tested,not applicable

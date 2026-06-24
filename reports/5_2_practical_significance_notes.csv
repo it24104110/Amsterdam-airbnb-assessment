@@ -1,0 +1,6 @@
+finding,statistical_result,effect_size_result,business_meaning
+Room type price difference,Significant in H1,very small,Entire homes and private rooms should be priced and benchmarked separately.
+Superhost rating difference,Significant in H2,very small,"Superhost status is related to ratings, but the rating difference is small because most ratings are already high."
+Review count group price difference,Significant in H3,very small,Review count alone should not drive pricing decisions because the effect size is small.
+Neighbourhood price differences,Significant in H4,small,"Neighbourhood matters for price, but it explains only part of price differences."
+Weekend vs weekday pricing,Not tested in H5,not applicable,"Calendar prices are missing, so date-level pricing decisions should not be made from this extract."

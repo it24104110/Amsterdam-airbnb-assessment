@@ -1,0 +1,7 @@
+dataset,flag,flagged_rows
+listings,invalid_coordinate_flag,0
+listings,invalid_availability_365_flag,0
+listings,negative_reviews_flag,0
+listings,invalid_review_score_flag,0
+calendar,invalid_min_max_nights_flag,0
+calendar,invalid_available_value_flag,0

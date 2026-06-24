@@ -1,0 +1,2 @@
+test_id,question,status,reason,safe_alternative
+H5,Are weekend and weekday calendar prices different?,Not testable with current Amsterdam extract,"calendar.price and calendar.adjusted_price are missing, so there are no daily prices to compare.",Use listing-level price for static price tests and use calendar availability for time-based supply analysis.

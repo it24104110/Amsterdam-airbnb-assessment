@@ -1,0 +1,6 @@
+component,status,evidence
+Knowledge base creation,Working,Project report files are converted into chunks in 7_8_rag_knowledge_base.csv
+Retrieval layer,Working,TF-IDF retrieval returns relevant source files for test questions
+Prompt engineering,Working,"Prompt includes system rules, retrieved context, source files, and limitations"
+GPT API call,Requires active API quota,"If HTTP 429 insufficient_quota appears, billing/quota must be fixed in the OpenAI account"
+Frontend UI,Future work,Notebook prototype is enough for assessment validation; Streamlit/React can be added later

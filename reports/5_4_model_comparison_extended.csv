@@ -1,0 +1,4 @@
+model,test_rows,r2_log_price,mae_price,median_abs_error_price
+baseline median price model,1454,-0.00030778601213388157,97.99037138927098,70.0
+simple ridge regression on log_price,1454,0.2786127942022214,85.85321373455659,60.65440017554094
+random forest on log_price,1454,0.2863455326271367,86.57204221079539,61.50531740313876

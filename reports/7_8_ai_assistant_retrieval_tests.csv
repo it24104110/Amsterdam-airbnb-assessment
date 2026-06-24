@@ -1,0 +1,8 @@
+test_id,question,retrieved_sources,top_similarity_score
+Q1,What are the main price drivers in Amsterdam Airbnb listings?,final_report_amsterdam_airbnb_analysis.md,0.26035521418077334
+Q2,Which neighbourhood or room type should a host use for price benchmarking?,final_report_amsterdam_airbnb_analysis.md,0.31480503623534567
+Q3,Can we forecast demand from the calendar data?,final_report_amsterdam_airbnb_analysis.md,0.2323100306661181
+Q4,How reliable is the price prediction model?,final_report_amsterdam_airbnb_analysis.md; 5_4_model_comparison_extended.csv,0.24395302173675684
+Q5,What should hosts improve based on reviews and ratings?,final_report_amsterdam_airbnb_analysis.md,0.13927253245866117
+Q6,What are the biggest limitations in this analysis?,final_report_amsterdam_airbnb_analysis.md,0.23011527125549042
+Q7,Give three business recommendations for a new Amsterdam host.,final_report_amsterdam_airbnb_analysis.md; 4_4_host_segment_summary.csv,0.1980097406750171

@@ -1,0 +1,5 @@
+dataset,rows,columns,duplicate_rows,total_missing_values,missing_value_pct
+listings,10480,79,0,86045,10.39
+calendar,3825200,7,0,7650400,28.57
+reviews,501084,6,0,32,0.0
+neighbourhoods,22,2,0,22,50.0

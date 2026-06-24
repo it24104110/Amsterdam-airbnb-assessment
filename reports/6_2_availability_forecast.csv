@@ -1,0 +1,4 @@
+calendar_month,forecast_method,forecast_availability_rate
+2026-10,simple linear trend continuation,1.0
+2026-11,simple linear trend continuation,1.0
+2026-12,simple linear trend continuation,1.0

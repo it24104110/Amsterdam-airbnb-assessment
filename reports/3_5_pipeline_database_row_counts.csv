@@ -1,0 +1,8 @@
+table,row_count
+dim_host,9201
+dim_neighbourhood,22
+dim_room_type,4
+dim_listing,10480
+fact_listing_snapshot,10480
+fact_calendar_availability,3825200
+fact_review,501084

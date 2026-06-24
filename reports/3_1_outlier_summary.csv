@@ -1,0 +1,16 @@
+dataset,column,non_null_count,outlier_count,outlier_pct,note,min,q1,median,q3,max,lower_bound,upper_bound
+listings,price,0,,,No numeric values available,,,,,,,
+listings,accommodates,10480,65.0,0.62,IQR rule,1.0,2.0,2.0,4.0,16.0,-1.0,7.0
+listings,bathrooms,5932,276.0,4.65,IQR rule,0.0,1.0,1.0,1.5,17.0,0.25,2.25
+listings,bedrooms,10174,358.0,3.52,IQR rule,0.0,1.0,1.0,2.0,17.0,-0.5,3.5
+listings,beds,5904,514.0,8.71,IQR rule,0.0,1.0,1.0,2.0,33.0,-0.5,3.5
+listings,minimum_nights,10480,426.0,4.06,IQR rule,1.0,2.0,3.0,4.0,1001.0,-1.0,7.0
+listings,maximum_nights,10480,1541.0,14.7,IQR rule,1.0,20.0,30.0,365.0,1125.0,-497.5,882.5
+listings,availability_365,10480,0.0,0.0,IQR rule,0.0,0.0,20.0,173.0,365.0,-259.5,432.5
+listings,number_of_reviews,10480,1482.0,14.14,IQR rule,0.0,3.0,10.0,30.0,5097.0,-37.5,70.5
+listings,reviews_per_month,9383,1285.0,13.69,IQR rule,0.01,0.2,0.41,0.91,99.42,-0.865,1.975
+listings,review_scores_rating,9383,527.0,5.62,IQR rule,1.0,4.79,4.92,5.0,5.0,4.475,5.3149999999999995
+calendar,price,0,,,No numeric values available,,,,,,,
+calendar,adjusted_price,0,,,No numeric values available,,,,,,,
+calendar,minimum_nights,3825200,159221.0,4.16,IQR rule,1.0,2.0,3.0,4.0,1001.0,-1.0,7.0
+calendar,maximum_nights,3825200,730.0,0.02,IQR rule,1.0,21.0,50.0,730.0,2147483647.0,-1042.5,1793.5

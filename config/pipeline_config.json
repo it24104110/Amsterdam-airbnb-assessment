@@ -1,0 +1,13 @@
+{
+  "city_name": "Amsterdam",
+  "raw_dir": "data/raw",
+  "processed_dir": "data/processed/pipeline",
+  "reports_dir": "reports",
+  "database_name": "airbnb_pipeline_model.sqlite",
+  "expected_files": {
+    "listings": "listings.csv",
+    "calendar": "calendar.csv",
+    "reviews": "reviews.csv",
+    "neighbourhoods": "neighbourhoods.csv"
+  }
+}

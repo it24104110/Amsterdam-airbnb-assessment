@@ -1,0 +1,5 @@
+room_type,listing_count,avg_listing_price,avg_availability_rate,avg_rating
+entire home/apt,8561,336.18,0.22,4.86
+private room,1839,175.73,0.421,4.76
+hotel room,49,5971.24,0.608,4.66
+shared room,31,130.27,0.32,4.76

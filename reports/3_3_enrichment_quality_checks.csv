@@ -1,0 +1,5 @@
+check,result,details
+Listing master row count equals listings row count,True,"listing_master=10480, listings_clean=10480"
+Listing master id is unique,True,"unique_ids=10480, rows=10480"
+All listings have calendar aggregate data,True,missing calendar aggregates=0
+Listings without reviews are allowed,True,listings without review aggregate=1097

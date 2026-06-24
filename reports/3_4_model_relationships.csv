@@ -1,0 +1,8 @@
+table,primary_key,foreign_keys,grain
+dim_host,host_id,None,One row per host
+dim_neighbourhood,neighbourhood_id,None,One row per neighbourhood
+dim_room_type,room_type_id,None,One row per room type
+dim_listing,listing_id,"host_id, neighbourhood_id, room_type_id",One row per listing
+fact_listing_snapshot,listing_id,listing_id,One row per listing snapshot
+fact_calendar_availability,calendar_fact_id,listing_id,One row per listing per date
+fact_review,review_id,listing_id,One row per review

@@ -1,0 +1,5 @@
+metric,value
+top_10_hosts_listing_share,0.017461832061068706
+top_50_hosts_listing_share,0.04990458015267175
+top_100_hosts_listing_share,0.0736641221374046
+hosts_needed_for_50_pct_listings,3961.0

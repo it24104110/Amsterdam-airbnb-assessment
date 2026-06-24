@@ -1,0 +1,24 @@
+task,columns,logic_used,reason
+Standardized price column,listings.price,"Remove currency symbols and commas, then convert to numeric with pd.to_numeric(errors='coerce').","Price must be numeric before price analysis. Missing prices are flagged, not imputed."
+Standardized price column,calendar.price,"Remove currency symbols and commas, then convert to numeric with pd.to_numeric(errors='coerce').","Price must be numeric before price analysis. Missing prices are flagged, not imputed."
+Standardized price column,calendar.adjusted_price,"Remove currency symbols and commas, then convert to numeric with pd.to_numeric(errors='coerce').","Price must be numeric before price analysis. Missing prices are flagged, not imputed."
+Parsed date column,listings.last_scraped,Use pd.to_datetime(errors='coerce') and flag non-null values that fail parsing.,Date columns need consistent datetime format for time-based analysis.
+Parsed date column,listings.calendar_last_scraped,Use pd.to_datetime(errors='coerce') and flag non-null values that fail parsing.,Date columns need consistent datetime format for time-based analysis.
+Parsed date column,listings.host_since,Use pd.to_datetime(errors='coerce') and flag non-null values that fail parsing.,Date columns need consistent datetime format for time-based analysis.
+Parsed date column,listings.first_review,Use pd.to_datetime(errors='coerce') and flag non-null values that fail parsing.,Date columns need consistent datetime format for time-based analysis.
+Parsed date column,listings.last_review,Use pd.to_datetime(errors='coerce') and flag non-null values that fail parsing.,Date columns need consistent datetime format for time-based analysis.
+Parsed date column,calendar.date,Use pd.to_datetime(errors='coerce') and flag non-null values that fail parsing.,Date columns need consistent datetime format for time-based analysis.
+Parsed date column,reviews.date,Use pd.to_datetime(errors='coerce') and flag non-null values that fail parsing.,Date columns need consistent datetime format for time-based analysis.
+Converted t/f field to Boolean,listings.host_is_superhost,"Map {'t': True, 'f': False}; flag non-null values that do not match either value.",Boolean values are easier and safer for filtering and aggregations.
+Converted t/f field to Boolean,listings.host_has_profile_pic,"Map {'t': True, 'f': False}; flag non-null values that do not match either value.",Boolean values are easier and safer for filtering and aggregations.
+Converted t/f field to Boolean,listings.host_identity_verified,"Map {'t': True, 'f': False}; flag non-null values that do not match either value.",Boolean values are easier and safer for filtering and aggregations.
+Converted t/f field to Boolean,listings.has_availability,"Map {'t': True, 'f': False}; flag non-null values that do not match either value.",Boolean values are easier and safer for filtering and aggregations.
+Converted t/f field to Boolean,calendar.available,"Map {'t': True, 'f': False}; flag non-null values that do not match either value.",Boolean values are easier and safer for filtering and aggregations.
+Standardized percentage column,listings.host_response_rate,"Remove percent sign, convert to numeric, then divide by 100.",Decimal format is easier for calculations and comparisons.
+Standardized percentage column,listings.host_acceptance_rate,"Remove percent sign, convert to numeric, then divide by 100.",Decimal format is easier for calculations and comparisons.
+Normalized text category,listings.property_type,Strip whitespace and convert to lowercase.,Consistent category labels prevent grouping errors.
+Normalized text category,listings.room_type,Strip whitespace and convert to lowercase.,Consistent category labels prevent grouping errors.
+Normalized neighbourhood names,"listings.neighbourhood_cleansed, neighbourhoods.neighbourhood",Strip whitespace and convert to uppercase.,Neighbourhood names need consistent formatting before joins.
+Handled missing values conservatively,important listing fields and reviews.comments,Create missing flags; fill review comments with empty string only for safe text processing; do not impute price.,Flags preserve missingness information without inventing values.
+Standardized geographic coordinates,"listings.latitude, listings.longitude","Convert to numeric, round to 5 decimals, and flag invalid coordinates.",Clean coordinates are needed for maps and neighbourhood/location analysis.
+Added validation flags,listings and calendar quality fields,"Create Boolean flags for invalid availability, negative counts, invalid scores, invalid night rules, and invalid t/f values.",Flagging keeps the data available while making quality issues visible.

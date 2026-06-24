@@ -1,0 +1,13 @@
+,price_clean,log_price,abs_log_price_corr
+accommodates,0.517,0.505,0.505
+bedrooms,0.495,0.476,0.476
+beds,0.369,0.329,0.329
+bathrooms,0.366,0.31,0.31
+number_of_reviews,-0.192,-0.246,0.246
+reviews_per_month,-0.166,-0.205,0.205
+review_scores_rating,0.122,0.155,0.155
+availability_rate,0.121,0.101,0.101
+minimum_nights,-0.038,-0.059,0.059
+calculated_host_listings_count,-0.039,-0.058,0.058
+maximum_nights,-0.026,-0.056,0.056
+host_tenure_months,-0.002,-0.002,0.002

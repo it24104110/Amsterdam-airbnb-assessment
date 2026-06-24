@@ -1,0 +1,2 @@
+model,train_rows,test_rows,r2_score,mae_log_price
+Linear regression on log_price,4361,1454,0.48997760196388795,0.2870087182071263

@@ -1,0 +1,6 @@
+output,source,transformation
+listings_clean.csv,raw listings.csv,price/date/boolean/text/geographic standardization and missing flags
+calendar_clean.csv,raw calendar.csv,"date parsing, t/f availability conversion, price standardization flags"
+reviews_clean.csv,raw reviews.csv,"date parsing, safe review comment text, comment missing flag"
+listing_master.csv,listings_clean + calendar aggregate + review aggregate + neighbourhood aggregate,"left joins by listing_id and neighbourhood, derived availability/review/host fields"
+airbnb_pipeline_model.sqlite,"listing_master.csv, calendar_clean.csv, reviews_clean.csv",SQLite star schema with dimension and fact tables
