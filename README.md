@@ -6,7 +6,7 @@ This repository contains an end-to-end data engineering and analytics assessment
 
 For the clearest review experience, inspect the artifacts in this order:
 
-1. `reports/final_report_amsterdam_airbnb_analysis.pdf` or `reports/final_report_amsterdam_airbnb_analysis.docx`
+1. `reports/final report.pdf` or `reports/final_report_amsterdam_airbnb_analysis.docx`
 2. `notebooks/02-dataset_familiarization.ipynb.ipynb`
 3. `notebooks/03-data_engineering_challenges.ipynb.ipynb`
 4. `notebooks/03-5-pipeline_design_automation.ipynb.ipynb`
@@ -171,6 +171,11 @@ The Section 7+8 AI Analyst Assistant is implemented as a notebook-based RAG prot
 5. Can call an external LLM API if a valid key and quota are available
 
 API keys are not included in this repository. Live LLM generation depends on the evaluator/user providing a valid key locally.
+
+## Demostration Video of most impressive components
+Demo video of explaining Dashboard insights and AI analyst assistant ( Beacuase of an error, video starts at 0:10)
+
+Google drive link - https://drive.google.com/file/d/1SeZP1NuV40XhyYpGpsccWUb2F_t709-7/view?usp=sharing
 
 ## Completed Work
 
